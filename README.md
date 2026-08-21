@@ -268,6 +268,6 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 ⭐ **If you find Third Eye useful, please star the repo — it helps others discover it!** ⭐
 
-[![Star History Chart](https://api.star-history.com/svg?repos=eli-labz/Third-Eye&type=Date)](https://star-history.com/#eli-labz/Third-Eye&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=eli-labz/Third-Eye&type=Date)](https://star-history.dera.page/#eli-labz/Third-Eye&type=Date)
 
 </div>
